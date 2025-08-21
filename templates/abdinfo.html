@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Info</title>
+        <link rel="stylesheet" href="/static/css/abdpython.css">    
+    </head>
+    <body>
+        <h1 id="nam">My name is {{name}}</h1>
+        {% for c in numofpics2bprinted %}
+        <img src="{% static 'images/MyPic17.jpeg' %}">
+        {% endfor %}
+    </body>
+</html>
+<!-- Or we can also use this to link css
+ href="{% static 'css/abdpython.css '%'}", but first adding this in the first line of code
+ {% load static %} -->
